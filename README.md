@@ -8,6 +8,12 @@ An unofficial **CC0-1.0** compatibility patch for **Vexon 1.0.0** on **Minecraft
 
 > **This is not the Anubis fork.** The attached crash report is from **Vexon** (`com.vexon...`, mod id `vexon`) and does not list Anubis in its mod list. This repository fixes that Vexon crash.
 
+> **Using the Anubis mobile fork?** Its optional
+> [`Anubis-1.0-Mobile-ARM64-VexonFix.jar`](https://github.com/maltsoup/anubis-mobile-arm64/releases/latest)
+> release already embeds this patched Vexon build in one jar. Do not install both
+> that bundle and a standalone Vexon jar — duplicate mod ids prevent Fabric from
+> launching.
+
 ## The crash
 
 Clicking **Bind: ...** on a module and pressing a key crashed while the ClickGUI was rendering the new label:
