@@ -1,0 +1,11 @@
+# Release artifact (published as a GitHub Release asset, not committed)
+/Vexon-1.0.0-Mobile-Fix.jar
+
+# Local build work
+/build/work/
+/build/.work/
+*.class
+
+# OS metadata
+.DS_Store
+Thumbs.db

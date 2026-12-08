@@ -1,0 +1,6 @@
+# SHA-256 checksums for the Vexon 1.0.0 mobile font fix
+# Generated 2026-12-08
+
+2866e8a46cfe679c62d6ee727952636c19182489762e5b20a96ea72a93430024  Vexon-1.0.0-Mobile-Fix.jar
+ae4e6e10d59d0a1500317764b21881ad883f8550e33c66e6142f7032c6fb566c  build/lib/asm-9.11.1.jar
+2b15c3c1b288a9fad3bb2cd6d988ba9521554914ed1f2a2029141fa3f483154a  build/lib/asm-tree-9.11.1.jar
